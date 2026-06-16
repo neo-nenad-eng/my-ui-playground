@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-atomic-tangerine-50: #fdf6ef;
+  --color-atomic-tangerine-100: #faeada;
+  --color-atomic-tangerine-200: #f4d1b4;
+  --color-atomic-tangerine-300: #edb284;
+  --color-atomic-tangerine-400: #e79564;
+  --color-atomic-tangerine-500: #de6b31;
+  --color-atomic-tangerine-600: #d05326;
+  --color-atomic-tangerine-700: #ac4022;
+  --color-atomic-tangerine-800: #8a3422;
+  --color-atomic-tangerine-900: #6f2d1f;
+  --color-atomic-tangerine-950: #3c140e;
+}
+
+@utility text-gradient-violet {
+  background: linear-gradient(to right, var(--color-violet-600), var(--color-indigo-600));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-tangerine {
+  background: linear-gradient(to right, var(--color-atomic-tangerine-400), var(--color-atomic-tangerine-600));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-sunset {
+  background: linear-gradient(to right, var(--color-amber-400), var(--color-rose-500));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@utility card-hover {
+  transition: all 0.2s ease;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.12);
+  }
+}
+
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--color-atomic-tangerine-500);
+    outline-offset: 2px;
+  }
+}
